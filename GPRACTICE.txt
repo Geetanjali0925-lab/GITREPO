@@ -1,2 +1,4 @@
 This is GITPRACTICE file.
 Programs need to be written.
+Edited in main
+added to feature
