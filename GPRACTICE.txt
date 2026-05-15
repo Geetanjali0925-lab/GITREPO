@@ -1,3 +1,8 @@
 This is GITPRACTICE file.
 Programs need to be written.
+<<<<<<< HEAD
 Add GIT commands.
+=======
+Edited in main
+added to feature
+>>>>>>> feature
